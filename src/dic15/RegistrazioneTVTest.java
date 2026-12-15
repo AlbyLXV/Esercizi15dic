@@ -19,7 +19,7 @@ public class RegistrazioneTVTest {
 
         
         do {
-            System.out.print("Inserisci l'anno di inizio registrazione: ");
+            System.out.print("Inserisci l'anno di inizio registrazione (2026-2027): ");
             valido = miaRegistrazione.setAnno(input.nextInt());
         } while (!valido);
 

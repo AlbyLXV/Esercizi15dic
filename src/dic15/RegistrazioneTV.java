@@ -4,7 +4,8 @@ public class RegistrazioneTV {
 
    
     private final int CANALE_MIN = 1;
-    private final int CANALE_MAX = 999; 
+    private final int CANALE_MAX = 999;
+    private final int ANNO_MAX = 2027;
     private final int ANNO_MIN = 2026;
     private final int DURATA_MIN = 1;
     private final int DURATA_MAX = 480; 
@@ -41,11 +42,11 @@ public class RegistrazioneTV {
     }
 
     public boolean setAnno(int anno) {
-        if (anno >= ANNO_MIN) {
+    	if (anno >= ANNO_MIN && anno <= ANNO_MAX) {
             this.anno = anno;
             return true;
         } else {
-            System.out.println("Errore: l'anno non puo' essere precedente al " + ANNO_MIN + ".");
+            System.out.println("Errore: l'anno deve essere compreso tra " + ANNO_MIN + " e " + ANNO_MAX + ".");
             return false;
         }
     }
